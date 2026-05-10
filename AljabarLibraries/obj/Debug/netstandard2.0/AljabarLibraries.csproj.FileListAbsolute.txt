@@ -1,0 +1,11 @@
+C:\Users\USER\Desktop\PRAKTIKUMFAIRUZ\KPL\TP_MODUL11_103022400091\AljabarLibraries\obj\Debug\netstandard2.0\AljabarLibraries.csproj.AssemblyReference.cache
+C:\Users\USER\Desktop\PRAKTIKUMFAIRUZ\KPL\TP_MODUL11_103022400091\AljabarLibraries\obj\Debug\netstandard2.0\AljabarLibraries.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USER\Desktop\PRAKTIKUMFAIRUZ\KPL\TP_MODUL11_103022400091\AljabarLibraries\obj\Debug\netstandard2.0\AljabarLibraries.AssemblyInfoInputs.cache
+C:\Users\USER\Desktop\PRAKTIKUMFAIRUZ\KPL\TP_MODUL11_103022400091\AljabarLibraries\obj\Debug\netstandard2.0\AljabarLibraries.AssemblyInfo.cs
+C:\Users\USER\Desktop\PRAKTIKUMFAIRUZ\KPL\TP_MODUL11_103022400091\AljabarLibraries\obj\Debug\netstandard2.0\AljabarLibraries.csproj.CoreCompileInputs.cache
+C:\Users\USER\Desktop\PRAKTIKUMFAIRUZ\KPL\TP_MODUL11_103022400091\AljabarLibraries\obj\Debug\netstandard2.0\AljabarLibraries.sourcelink.json
+C:\Users\USER\Desktop\PRAKTIKUMFAIRUZ\KPL\TP_MODUL11_103022400091\AljabarLibraries\bin\Debug\netstandard2.0\AljabarLibraries.deps.json
+C:\Users\USER\Desktop\PRAKTIKUMFAIRUZ\KPL\TP_MODUL11_103022400091\AljabarLibraries\bin\Debug\netstandard2.0\AljabarLibraries.dll
+C:\Users\USER\Desktop\PRAKTIKUMFAIRUZ\KPL\TP_MODUL11_103022400091\AljabarLibraries\bin\Debug\netstandard2.0\AljabarLibraries.pdb
+C:\Users\USER\Desktop\PRAKTIKUMFAIRUZ\KPL\TP_MODUL11_103022400091\AljabarLibraries\obj\Debug\netstandard2.0\AljabarLibraries.dll
+C:\Users\USER\Desktop\PRAKTIKUMFAIRUZ\KPL\TP_MODUL11_103022400091\AljabarLibraries\obj\Debug\netstandard2.0\AljabarLibraries.pdb
